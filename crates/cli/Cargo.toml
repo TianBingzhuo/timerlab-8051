@@ -1,0 +1,11 @@
+[package]
+name = "timerlab-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+timerlab-core = { path = "../core" }
+timerlab-codegen = { path = "../codegen" }

@@ -1,0 +1,18 @@
+TimerLab 8051 | Classic timer CLI
+Maintainer: Bingzhuo Tian (田秉卓)
+
+Portable subset of the Apache-2.0 TimerLab vNext development sources.
+This edition includes the classic timer mathematics, C51 text generator
+and command-line interface. The workspace manifest, lockfile, documentation
+and worked-example tests are specific to this distribution. Development and
+packaging involved AI assistance, including OpenAI Codex.
+
+The original TimerLab source notice follows.
+
+TimerLab vNext development sources.
+This source candidate is distributed under the Apache License, Version 2.0.
+No Windows runtime or third-party crate source is bundled in this source tree.
+Original uploaded archives retain their own provenance and are not relicensed by this notice.
+
+Rust dependencies are fetched separately according to Cargo.lock. No Keil
+compiler, device header, data sheet or vendor runtime is distributed here.
