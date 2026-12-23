@@ -62,6 +62,8 @@ The first build needs the dependencies in [Cargo.lock](Cargo.lock). With those c
 
 ## Contributing
 
+The maintainer has limited time and uses AI tools for maintenance and occasional refactoring. The maintainer aims to review and merge well-tested changes that fit the project. There is no fixed review or release schedule, and not every pull request can be merged.
+
 Bug reports and pull requests are welcome. A useful report includes the command, expected register bytes and actual output. For timing measurements, include the exact chip, clock and measurement method.
 
 Maintained by Bingzhuo Tian. AI tools including Codex contributed to implementation, tests and documentation. This portable edition contains the classic calculation path from TimerLab. Its version numbers are independent of the desktop application.
